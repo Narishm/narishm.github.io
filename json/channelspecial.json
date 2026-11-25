@@ -426,6 +426,16 @@
       "edition": "Watchalong",
       "platform": ["SPECIAL"],
       "unlocks": []
+    },
+    {
+      "id": "ootremake",
+      "era": "CHANNEL",
+      "order": 1,
+      "type": "",
+      "title": "Ocarina of Time Remake",
+      "edition": "Thanksgiving Special 2026",
+      "platform": ["SPECIAL"],
+      "unlocks": []
     }
   ]
 }
