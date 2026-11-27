@@ -80,6 +80,16 @@
       "edition": "Collaboration",
       "platform": ["STEAM"],
       "unlocks": []
+    },
+    {
+      "id": "mcc",
+      "era": "COLLAB",
+      "order": 4,
+      "type": "",
+      "title": "Minecraft",
+      "edition": "Collaboration",
+      "platform": ["STEAM"],
+      "unlocks": []
     }
   ]
 }
