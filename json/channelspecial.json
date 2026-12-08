@@ -436,6 +436,16 @@
       "edition": "Thanksgiving Special 2026",
       "platform": ["SPECIAL"],
       "unlocks": []
+    },
+    {
+      "id": "sog",
+      "era": "CHANNEL",
+      "order": 1,
+      "type": "",
+      "title": "Save One Game",
+      "edition": "",
+      "platform": ["SPECIAL"],
+      "unlocks": []
     }
   ]
 }
