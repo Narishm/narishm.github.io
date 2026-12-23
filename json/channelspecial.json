@@ -348,31 +348,31 @@
       "unlocks": []
     },
     {
-      "id": "ce2s2026",
+      "id": "pcs2026",
       "era": "CHANNEL",
       "order": 1,
       "type": "",
-      "title": "",
+      "title": "Portal",
       "edition": "Christmas Eve² Special",
       "platform": ["SPECIAL"],
       "unlocks": []
     },
     {
-      "id": "ces2026",
+      "id": "mcs2026",
       "era": "CHANNEL",
       "order": 1,
       "type": "",
-      "title": "",
+      "title": "Myst",
       "edition": "Christmas Eve Special",
       "platform": ["SPECIAL"],
       "unlocks": []
     },
     {
-      "id": "cs2026",
+      "id": "sfcs2026",
       "era": "CHANNEL",
       "order": 1,
       "type": "",
-      "title": "",
+      "title": "StarFox",
       "edition": "Christmas Special",
       "platform": ["SPECIAL"],
       "unlocks": []
