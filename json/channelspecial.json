@@ -446,6 +446,16 @@
       "edition": "",
       "platform": ["SPECIAL"],
       "unlocks": []
+    },
+    {
+      "id": "d4f",
+      "era": "CHANNEL",
+      "order": 1,
+      "type": "",
+      "title": "Diablo IV: Lord of Hatred",
+      "edition": "",
+      "platform": ["SPECIAL"],
+      "unlocks": []
     }
   ]
 }
