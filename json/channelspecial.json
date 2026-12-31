@@ -456,6 +456,16 @@
       "edition": "",
       "platform": ["SPECIAL"],
       "unlocks": []
+    },
+    {
+      "id": "p2",
+      "era": "CHANNEL",
+      "order": 1,
+      "type": "",
+      "title": "Portal 2",
+      "edition": "New Year's Special 2026",
+      "platform": ["SPECIAL"],
+      "unlocks": []
     }
   ]
 }
